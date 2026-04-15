@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop - E-Commerce Aggregator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SmartShop</div>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search for products...">
+            <button id="search-btn">Search</button>
+        </div>
+        <button id="cart-btn" class="cart-btn">🛒 Cart</button>
+    </header>
+    <nav class="categories">
+        <a href="#">🛍️ For You</a>
+        <a href="#">👕 Fashion</a>
+        <a href="#">📱 Mobiles</a>
+        <a href="#">💄 Beauty</a>
+        <a href="#">💻 Electronics</a>
+        <a href="#">🛋️ Home</a>
+        <a href="#">📺 Appliances</a>
+        <a href="#">🧸 Toys & Baby</a>
+        <a href="#">🍯 Food & Health</a>
+    </nav>
+    <section class="products" id="products-section">
+        <h2>Search Results</h2>
+        <div class="filters">
+            <input type="number" id="min-price" placeholder="Min Price">
+            <input type="number" id="max-price" placeholder="Max Price">
+            <button id="apply-filters">Apply Filters</button>
+        </div>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be inserted here -->
+        </div>
+    </section>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Mega Sale Festival</h1>
+            <p>Up to 70% OFF on all products</p>
+            <div class="countdown" id="countdown">Ends in 02:15:30</div>
+            <button class="hero-btn">Shop Now</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://picsum.photos/600/400?random=301" alt="Mega Sale">
+        </div>
+    </section>
+
+    <!-- Deal Grids -->
+    <section class="deal-grids">
+        <h2>Today's Hot Deals</h2>
+        <div class="deal-grid" id="deal-grid">
+            <!-- Deal cards will be inserted here -->
+        </div>
+    </section>
+
+    <!-- Category-Based Offers -->
+    <section class="category-offers">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-banner" style="background-image: url('https://picsum.photos/300/150?random=401');">
+                    <h3>Mobiles & Gadgets</h3>
+                    <p>50% OFF</p>
+                </div>
+                <div class="category-products" id="mobiles-deals">
+                    <!-- Products -->
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-banner" style="background-image: url('https://picsum.photos/300/150?random=402');">
+                    <h3>Fashion & Lifestyle</h3>
+                    <p>Buy 1 Get 1 Free</p>
+                </div>
+                <div class="category-products" id="fashion-deals">
+                    <!-- Products -->
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-banner" style="background-image: url('https://picsum.photos/300/150?random=403');">
+                    <h3>Home & Kitchen</h3>
+                    <p>Up to 60% OFF</p>
+                </div>
+                <div class="category-products" id="home-deals">
+                    <!-- Products -->
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-banner" style="background-image: url('https://picsum.photos/300/150?random=404');">
+                    <h3>Beauty & Health</h3>
+                    <p>30% OFF</p>
+                </div>
+                <div class="category-products" id="beauty-deals">
+                    <!-- Products -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banners -->
+    <section class="promo-banners">
+        <div class="promo-carousel">
+            <div class="promo-slide">
+                <h3>Buy 1 Get 1 Free</h3>
+                <p>On selected fashion items</p>
+            </div>
+            <div class="promo-slide">
+                <h3>Bank Card Discounts</h3>
+                <p>Extra 10% off with HDFC cards</p>
+            </div>
+            <div class="promo-slide">
+                <h3>Exchange Offers</h3>
+                <p>Up to ₹5000 exchange bonus</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Deals Carousel -->
+    <section class="trending-deals">
+        <h2>Trending Deals</h2>
+        <div class="trending-carousel" id="trending-deals-carousel">
+            <!-- Trending deals -->
+        </div>
+    </section>
+
+    <!-- Customer Favorites -->
+    <section class="customer-favorites">
+        <h2>Most Loved Deals</h2>
+        <div class="favorites-grid" id="favorites-grid">
+            <!-- Favorites -->
+        </div>
+    </section>
+
+    <section class="banner">
+        <div class="carousel">
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/800/300?random=101');">
+                <div class="banner-text">
+                    <img src="https://picsum.photos/150/150?random=201" alt="Electronics Product" class="banner-product-img">
+                    <h2>50% OFF on Electronics</h2>
+                    <p>Shop the latest gadgets and devices</p>
+                    <button class="banner-btn">Shop Now</button>
+                </div>
+            </div>
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/800/300?random=102');">
+                <div class="banner-text">
+                    <img src="https://picsum.photos/150/150?random=202" alt="Fashion Product" class="banner-product-img">
+                    <h2>Buy 1 Get 1 Free</h2>
+                    <p>On Fashion & Beauty products</p>
+                    <button class="banner-btn">Explore Deals</button>
+                </div>
+            </div>
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/800/300?random=103');">
+                <div class="banner-text">
+                    <img src="https://picsum.photos/150/150?random=203" alt="Delivery Icon" class="banner-product-img">
+                    <h2>Free Delivery</h2>
+                    <p>On orders above ₹500</p>
+                    <button class="banner-btn">Start Shopping</button>
+                </div>
+            </div>
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/800/300?random=104');">
+                <div class="banner-text">
+                    <img src="https://picsum.photos/150/150?random=204" alt="Home Product" class="banner-product-img">
+                    <h2>Trending Deals</h2>
+                    <p>Up to 70% off on Home & Kitchen</p>
+                    <button class="banner-btn">View Offers</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="trending">
+        <h2>Trending Products</h2>
+        <div class="product-grid" id="trending-grid">
+            <!-- Trending products will be inserted here -->
+        </div>
+    </section>
+    <section class="deals">
+        <h2>Deals of the Day</h2>
+        <div class="product-grid" id="deals-grid">
+            <!-- Deals will be inserted here -->
+        </div>
+    </section>
+    <section class="promo">
+        <h2>Special Offers</h2>
+        <div class="promo-banners">
+            <img src="https://picsum.photos/600/200?random=5" alt="Flash Sale">
+            <img src="https://picsum.photos/600/200?random=6" alt="Big Discount">
+            <img src="https://picsum.photos/600/200?random=7" alt="Exclusive Offer">
+        </div>
+    </section>
+    <section class="recent-searches">
+        <h3>Recently Searched</h3>
+        <div id="recent-list"></div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
